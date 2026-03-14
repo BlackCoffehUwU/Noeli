@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pagina para mi amorcito</title>
+
+<style>
+
+body{
+    margin:0;
+    font-family: Georgia, serif;
+
+    background-image:
+    linear-gradient(rgba(255,255,255,0.4), rgba(255,255,255,0.4)),
+    url("https://images6.alphacoders.com/140/1403576.png");
+
+    background-size: cover;
+    background-position: center;
+    height:100vh;
+}
+
+/* titulo arriba centrado */
+#titulo{
+    position:absolute;
+    top:30px;
+    width:100%;
+    text-align:center;
+}
+
+/* texto principal centrado */
+.contenido{
+    max-width:900px;
+    margin:auto;
+    margin-top:150px;
+    text-align:center;
+}
+
+#reflex{
+    text-align:left;
+    margin-top:20px;
+}
+
+.kimi1{
+    display:block;
+    margin-top:10px;
+    height:100px;
+}
+
+/* firma */
+#outro{
+    position:absolute;
+    bottom: -40px;
+    right:30px;
+}
+
+.hearts{
+    position:fixed;
+    width:100%;
+    height:100%;
+    top:0;
+    left:0;
+    pointer-events:none;
+    overflow:hidden;
+}
+
+.heart{
+    position:absolute;
+    bottom:-50px;
+    font-size:24px;
+    animation: subir 10s linear infinite;
+}
+
+@keyframes subir{
+    0%{
+        transform:translateY(0);
+        opacity:1;
+    }
+    100%{
+        transform:translateY(-120vh);
+        opacity:0;
+    }
+}
+
+/* posiciones diferentes */
+
+.heart:nth-child(1){ left:10%; animation-duration:8s;}
+.heart:nth-child(2){ left:20%; animation-duration:12s;}
+.heart:nth-child(3){ left:35%; animation-duration:10s;}
+.heart:nth-child(4){ left:50%; animation-duration:14s;}
+.heart:nth-child(5){ left:65%; animation-duration:9s;}
+.heart:nth-child(6){ left:80%; animation-duration:11s;}
+.heart:nth-child(7){ left:90%; animation-duration:13s;}
+
+#titulo{
+    animation: latido 1.5s infinite;
+}
+
+@keyframes latido{
+    0%{transform:scale(1);}
+    50%{transform:scale(1.08);}
+    100%{transform:scale(1);}
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1 id="titulo">Pagina para mi amorcito noelia :3</h1>
+
+<div class="contenido">
+
+<h2>
+Eres lo mas lindo q me ha sucedido en mi vida, te amo mucho, no quiero dejarte, espero estes a mi lado
+siempre, quiero casarme contigo, traerte a colombia, que vivamos juntos, que hagamos el amor todas las noches,
+salir, comprarte tus kilos de helado, que me cocines, pasarla bien, hay tantas cosas que quiero hacer contigo,
+y espero algun dia se me cumplan, te amo demasiado, gracias por siempre estar para mi y por soportarme tanto,
+eres el rayo de luz mas lindo que ha llegado a mi vida. te amo mucho, espero siempre lo sepas, y nunca se te
+olvide lo mucho que te amo, eres mi unica mujer la unica que quiero en mi vida, no necesito a otra mas que a ti.
+te amo muchi, gracias por perdonarme todas mis cagadas y por hacer todo lo que haces por mi, palabras
+no son suficientes para demostrarte todo el amor tan inmenso que tengo por ti.
+</h2>
+
+<h2 id="reflex">
+Tienes una cara muy linda que me encanta mucho, espero y nunca olvides eso mi amor hermoso
+</h2>
+
+<img src="https://media.discordapp.net/attachments/1250605284251140107/1482189557595242497/0341ec03-1b50-4e14-93cc-b2cdcbe9f486.jpg?ex=69b60c18&is=69b4ba98&hm=e226e19edb1f155205f6adf7da40a33ee9c8c2d52c15fabaa7cca40cf82b4d54&=&format=webp&width=1104&height=636"
+class="kimi1">
+
+</div>
+
+<div class="hearts">
+<span class="heart">❤️</span>
+<span class="heart">💖</span>
+<span class="heart">💗</span>
+<span class="heart">💕</span>
+<span class="heart">💘</span>
+<span class="heart">❤️</span>
+<span class="heart">💖</span>
+</div>
+
+</body>
+</html>
